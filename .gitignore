@@ -1,0 +1,5 @@
+.env
+*.env
+*.log
+password
+MASTER_PASSWORD.txt
