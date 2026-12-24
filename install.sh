@@ -2,7 +2,7 @@
 # Instala minipc-provision desde el ultimo release y lo ejecuta.
 set -euo pipefail
 
-REPO="TU_USUARIO/minipc"
+REPO="joalopez/minipc"
 BASE_URL="${MINIPC_URL:-https://github.com/$REPO/releases/latest/download}"
 DEST="${MINIPC_DEST:-/usr/local/sbin/minipc-provision}"
 

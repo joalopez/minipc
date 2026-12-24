@@ -5,7 +5,7 @@ Prepara un mini PC con Debian 12 o Ubuntu 24.04 LTS: Docker, firewall, Tailscale
 ## Instalar
 
 ```bash
-curl -fsSL https://github.com/TU_USUARIO/minipc/releases/latest/download/install.sh | sudo bash
+curl -fsSL https://github.com/joalopez/minipc/releases/latest/download/install.sh | sudo bash
 ```
 
 Si el equipo no tiene `curl`: `sudo apt-get update && sudo apt-get install -y curl`. En Debian sin `sudo`, ejecutá el comando como root y quitá `sudo`.
